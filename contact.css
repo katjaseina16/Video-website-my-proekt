@@ -1,0 +1,354 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e8e8e8;
+    color: #10243d;
+    padding: 20px;
+}
+
+/* MAIN PAGE */
+
+.page-container {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 1050px;
+    margin: 0 auto;
+    background: #0876ad;
+    border: 5px solid #07366f;
+}
+
+/* HEADER */
+
+.header {
+    margin: 20px 55px 15px;
+    padding: 22px 15px;
+    background: #079ac5;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.header h1 {
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 65px;
+    padding: 15px 20px 22px;
+    background: #073d83;
+}
+
+.nav-button {
+    width: 120px;
+    height: 88px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+    background: #087ac5;
+    border: 1px solid #0567ae;
+    border-radius: 8px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+
+    transition: background 0.2s ease;
+}
+
+.nav-button:hover,
+.nav-button.active {
+    background: #07539b;
+}
+
+.nav-icon {
+    font-size: 30px;
+}
+
+/* SEPARATOR */
+
+.separator {
+    height: 4px;
+    width: 100%;
+    background: #dce9e9;
+}
+
+/* CONTACT BACKGROUND */
+
+.contact-area {
+    min-height: 790px;
+    padding: 55px 8%;
+    background: #106793;
+}
+
+/* OUTER LIGHT FRAME */
+
+.contact-outer {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 35px 30px;
+    background: #dce9e5;
+    border-radius: 7px;
+}
+
+/* INNER CONTACT PANEL */
+
+.contact-inner {
+    min-height: 570px;
+    padding: 25px 35px;
+    background: #83b5c1;
+    border-radius: 7px;
+    color: #10243d;
+}
+
+/* HEADINGS AND TEXT */
+
+.contact-inner h2 {
+    margin-bottom: 12px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.intro {
+    margin: 0 0 34px;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.55;
+}
+
+.contact-inner h3 {
+    margin-bottom: 28px;
+    font-size: 23px;
+}
+
+/* CONTACT METHODS */
+
+.contact-list {
+    list-style: none;
+    margin: 0 0 45px;
+}
+
+.contact-row {
+    display: grid;
+    grid-template-columns: minmax(210px, 1fr) 55px minmax(180px, 220px);
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.contact-label {
+    position: relative;
+    padding-left: 25px;
+    font-size: 22px;
+}
+
+.contact-label::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* SOCIAL MEDIA ICONS */
+
+.contact-icon {
+    width: 25px;
+    height: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.messenger-icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+
+
+
+
+.messenger-icon {
+    color: white;
+    background: #0f79d6;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+.gmail-icon {
+    color: #e64b3c;
+    background: transparent;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+/* CONTACT LINKS */
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.contact-value {
+    min-height: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 8px;
+    background: #f5eee6;
+    color: #17243a;
+
+    text-decoration: none;
+    border: 1px solid #d5d0c8;
+
+    font-size: 13px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.contact-value:hover {
+    background: rgb(185, 235, 239);
+    text-decoration: underline;
+}
+
+/* CLOSING MESSAGE */
+
+.closing {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+
+
+
+
+/* MOBILE VERSION */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .page-container {
+        border-width: 3px;
+    }
+
+    .header {
+        margin: 12px 8px;
+        padding: 18px 8px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .navigation {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .nav-button {
+        width: 100%;
+        height: 80px;
+        font-size: 16px;
+    }
+
+    .nav-icon {
+        font-size: 27px;
+    }
+
+    .contact-area {
+        padding: 25px 10px;
+    }
+
+    .contact-outer {
+        padding: 18px 12px;
+    }
+
+    .contact-inner {
+        min-height: auto;
+        padding: 22px 14px;
+    }
+
+    .contact-inner h2 {
+        font-size: 21px;
+    }
+
+    .intro {
+        font-size: 15px;
+    }
+
+    .contact-inner h3 {
+        font-size: 19px;
+    }
+
+    .contact-row {
+        grid-template-columns: 1fr 40px;
+        gap: 8px;
+    }
+
+    .contact-label {
+        font-size: 16px;
+    }
+
+    .contact-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 24px;
+    }
+
+    .gmail-icon {
+        font-size: 32px;
+    }
+
+    .contact-value {
+        grid-column: 1 / -1;
+        min-height: 40px;
+        font-size: 12px;
+    }
+
+    .closing {
+        font-size: 17px;
+    }
+}
